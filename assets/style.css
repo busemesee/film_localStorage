@@ -1,0 +1,16 @@
+.btn {
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    opacity: 0.85;
+}
+
+.btn-danger:hover {
+    background-color: #c0392b;
+}
+
+.btn-dark:hover {
+    background-color: #2c3e50;
+}
